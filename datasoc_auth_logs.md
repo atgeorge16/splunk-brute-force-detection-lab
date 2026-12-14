@@ -1,0 +1,10 @@
+{"timestamp":"2026-12-06T21:51:05Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"admin","src_ip":"192.168.10.45","auth_method":"NTLM","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:51:40Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"admin","src_ip":"192.168.10.45","auth_method":"NTLM","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:52:15Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"svc_backup","src_ip":"192.168.10.45","auth_method":"Kerberos","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:53:02Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"admin","src_ip":"192.168.10.45","auth_method":"NTLM","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:54:10Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"jdoe","src_ip":"192.168.10.45","auth_method":"NTLM","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:55:20Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"admin","src_ip":"192.168.10.45","auth_method":"NTLM","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:56:05Z","host":"WIN-DC01","event_id":4625,"status":"failed","user":"admin","src_ip":"192.168.10.45","auth_method":"NTLM","reason":"bad_password"}
+{"timestamp":"2026-12-06T21:56:50Z","host":"WIN-DC01","event_id":4624,"status":"success","user":"jdoe","src_ip":"192.168.10.22","auth_method":"Kerberos","reason":"none"}
+{"timestamp":"2026-12-06T21:57:30Z","host":"WIN-DC01","event_id":4624,"status":"success","user":"admin","src_ip":"192.168.10.12","auth_method":"Kerberos","reason":"none"}
+{"timestamp":"2026-12-06T21:58:15Z","host":"WIN-DC01","event_id":4624,"status":"success","user":"analyst01","src_ip":"192.168.10.15","auth_method":"Kerberos","reason":"none"}
